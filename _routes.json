@@ -1,5 +1,5 @@
 {
   "version": 1,
-  "include": ["/api/availability.json", "/m/*"],
+  "include": ["/api/availability.json", "/m/*", "/w/*"],
   "exclude": []
 }
